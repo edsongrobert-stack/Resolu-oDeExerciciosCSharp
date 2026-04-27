@@ -1,0 +1,14 @@
+C:\Users\fic\Desktop\Edson_InicioCSharp\bin\Debug\net8.0\Edson_InicioCSharp.exe
+C:\Users\fic\Desktop\Edson_InicioCSharp\bin\Debug\net8.0\Edson_InicioCSharp.deps.json
+C:\Users\fic\Desktop\Edson_InicioCSharp\bin\Debug\net8.0\Edson_InicioCSharp.runtimeconfig.json
+C:\Users\fic\Desktop\Edson_InicioCSharp\bin\Debug\net8.0\Edson_InicioCSharp.dll
+C:\Users\fic\Desktop\Edson_InicioCSharp\bin\Debug\net8.0\Edson_InicioCSharp.pdb
+C:\Users\fic\Desktop\Edson_InicioCSharp\obj\Debug\net8.0\Edson_InicioCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\Edson_InicioCSharp\obj\Debug\net8.0\Edson_InicioCSharp.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\Edson_InicioCSharp\obj\Debug\net8.0\Edson_InicioCSharp.AssemblyInfo.cs
+C:\Users\fic\Desktop\Edson_InicioCSharp\obj\Debug\net8.0\Edson_InicioCSharp.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\Edson_InicioCSharp\obj\Debug\net8.0\Edson_InicioCSharp.dll
+C:\Users\fic\Desktop\Edson_InicioCSharp\obj\Debug\net8.0\refint\Edson_InicioCSharp.dll
+C:\Users\fic\Desktop\Edson_InicioCSharp\obj\Debug\net8.0\Edson_InicioCSharp.pdb
+C:\Users\fic\Desktop\Edson_InicioCSharp\obj\Debug\net8.0\Edson_InicioCSharp.genruntimeconfig.cache
+C:\Users\fic\Desktop\Edson_InicioCSharp\obj\Debug\net8.0\ref\Edson_InicioCSharp.dll
